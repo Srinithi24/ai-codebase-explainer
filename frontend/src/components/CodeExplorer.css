@@ -1,0 +1,133 @@
+.code-explorer {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.code-explorer h2 {
+  margin: 0 0 1.5rem 0;
+  color: #1f2937;
+  font-size: 1.5rem;
+}
+
+.modules-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.module-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.module-header {
+  padding: 1rem;
+  background-color: #f9fafb;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  transition: background-color 0.2s;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.module-header:hover {
+  background-color: #f3f4ff;
+}
+
+.toggle-icon {
+  color: #667eea;
+  font-size: 0.8rem;
+  min-width: 20px;
+}
+
+.module-name {
+  font-weight: 600;
+  color: #1f2937;
+  flex: 1;
+}
+
+.module-language {
+  display: inline-block;
+  background-color: #dbeafe;
+  color: #0284c7;
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.module-content {
+  padding: 1rem;
+  background-color: white;
+}
+
+.module-section {
+  margin-bottom: 1rem;
+}
+
+.module-section:last-child {
+  margin-bottom: 0;
+}
+
+.module-section h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+  text-transform: uppercase;
+}
+
+.module-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.module-section li {
+  padding: 0.4rem 0;
+  color: #4b5563;
+  font-size: 0.9rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.module-section li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #667eea;
+}
+
+.module-section li.more {
+  color: #9ca3af;
+  font-style: italic;
+}
+
+.loading,
+.error,
+.no-data {
+  padding: 2rem;
+  text-align: center;
+  color: #6b7280;
+  background-color: white;
+  border-radius: 0.75rem;
+  border: 1px solid #e5e7eb;
+}
+
+.error {
+  color: #c33;
+  background-color: #fee;
+  border-left: 4px solid #c33;
+}
+
+@media (max-width: 768px) {
+  .modules-list {
+    max-height: 400px;
+  }
+}
